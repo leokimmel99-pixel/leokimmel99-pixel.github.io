@@ -1,0 +1,23 @@
+# ClearVoice
+
+> ClearVoice is a free iPhone app that helps people with slurred or impaired speech be understood: it recognizes their speech on-device and says it back clearly.
+
+ClearVoice is a free iPhone app for people whose speech is hard to understand, such as slurred speech from ALS, Parkinson's, a stroke or cerebral palsy. You teach it with a few short phrases. It recognizes your speech on your iPhone and says your words back in a clear voice, and it keeps learning.
+
+ClearVoice (App Store name "ClearVoice: Be Understood") is made by independent developer Leo Kimmel. It is not Advanced Bionics ClearVoice, clearvoice.in or clearvoice.com.
+
+- App Store: https://apps.apple.com/us/app/id6832803935
+- About: https://leokimmel99-pixel.github.io/about/
+- Privacy: https://leokimmel99-pixel.github.io/answers/is-clearvoice-private/
+
+## Guides
+- [Is there an app that understands slurred speech?](https://leokimmel99-pixel.github.io/answers/app-that-understands-slurred-speech/)
+- [Speech to text for dysarthria on iPhone](https://leokimmel99-pixel.github.io/answers/dysarthria-speech-to-text-iphone/)
+- [Best apps for being understood with impaired speech](https://leokimmel99-pixel.github.io/answers/best-apps-for-impaired-speech/)
+- [ClearVoice vs the iPhone's built-in speech features](https://leokimmel99-pixel.github.io/answers/clearvoice-vs-iphone-accessibility-features/)
+- [ClearVoice vs Voiceitt](https://leokimmel99-pixel.github.io/answers/clearvoice-vs-voiceitt/)
+- [An app to help people with ALS be understood](https://leokimmel99-pixel.github.io/answers/als-speech-app-iphone/)
+- [An app for Parkinson's speech](https://leokimmel99-pixel.github.io/answers/parkinsons-speech-app-iphone/)
+- [An app for speech after a stroke](https://leokimmel99-pixel.github.io/answers/stroke-speech-app-iphone/)
+- [An app for cerebral palsy speech](https://leokimmel99-pixel.github.io/answers/cerebral-palsy-speech-app-iphone/)
+- [Is ClearVoice private?](https://leokimmel99-pixel.github.io/answers/is-clearvoice-private/)
