@@ -20,4 +20,7 @@ ClearVoice (App Store name "ClearVoice: Be Understood") is made by independent d
 - [An app for Parkinson's speech](https://leokimmel99-pixel.github.io/answers/parkinsons-speech-app-iphone/)
 - [An app for speech after a stroke](https://leokimmel99-pixel.github.io/answers/stroke-speech-app-iphone/)
 - [An app for cerebral palsy speech](https://leokimmel99-pixel.github.io/answers/cerebral-palsy-speech-app-iphone/)
+- [An app for slurred speech with multiple sclerosis](https://leokimmel99-pixel.github.io/answers/multiple-sclerosis-speech-app-iphone/)
+- [An app for slurred speech after a brain injury](https://leokimmel99-pixel.github.io/answers/brain-injury-speech-app-iphone/)
+- [How to understand someone with slurred speech](https://leokimmel99-pixel.github.io/answers/how-to-understand-someone-with-slurred-speech/)
 - [Is ClearVoice private?](https://leokimmel99-pixel.github.io/answers/is-clearvoice-private/)
